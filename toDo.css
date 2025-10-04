@@ -64,10 +64,10 @@ ul li{
     user-select: none;
     cursor: pointer;
     position: relative;
-     word-wrap: break-word;
-     overflow-wrap: break-word;
-  white-space: normal;
-  max-width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    max-width: 100%;
   
 
 }

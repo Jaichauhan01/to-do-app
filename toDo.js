@@ -30,14 +30,7 @@ else if(e.target.tagName === "SPAN"){
     e.target.parentElement.remove();
     saveData();
 }
-},false);
-
-inputBox.addEventListener("keydown", function(e) {
-    if (e.key === "Enter") {
-        addTask();
-    }
 });
-
 
 
 let saveData = ()=>{
@@ -45,6 +38,5 @@ let saveData = ()=>{
 }
 
 let showList = () =>{
-    listContainer.innerHTML = localStorage.getItem("data");
+    listContainer.innerHTML = localStorage.getItem()
 }
-showList();
